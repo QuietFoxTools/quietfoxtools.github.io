@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet Fox Tools</title>
+<meta name="description" content="Focused tools for game developers, starting with real-time lighting and rendering.">
+<meta property="og:title" content="Quiet Fox Tools">
+<meta property="og:description" content="Quiet tools that do the heavy lifting.">
+<meta property="og:image" content="https://quiet-fox-tools.github.io/img/og.png">
+<meta property="og:url" content="https://quiet-fox-tools.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<style>
+  :root {
+    --cream: #faecd6;
+    --paper: #fdf4e6;
+    --ink: #3a1a0e;
+    --muted: #7a5a48;
+    --orange: #ea7324;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 72px 24px 48px;
+    text-align: center;
+  }
+  .fox {
+    width: 168px;
+    height: auto;
+    display: block;
+    margin: 0 auto 28px;
+  }
+  h1 {
+    font-size: clamp(36px, 7vw, 56px);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+  }
+  .headline {
+    margin-top: 14px;
+    font-size: clamp(18px, 3vw, 22px);
+    font-weight: 600;
+    color: var(--orange);
+  }
+  .about {
+    margin: 28px auto 0;
+    max-width: 560px;
+    font-size: 17px;
+    color: var(--muted);
+  }
+  .divider {
+    margin: 56px auto 40px;
+    width: 96px;
+    height: 8px;
+    background:
+      linear-gradient(90deg, var(--ink) 0 8px, transparent 8px 16px, var(--ink) 16px 24px, transparent 24px 32px,
+        var(--orange) 32px 64px, transparent 64px 72px, var(--ink) 72px 80px, transparent 80px 88px, var(--ink) 88px 96px);
+  }
+  h2 {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+  .tool {
+    background: var(--paper);
+    border: 3px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--ink);
+    padding: 22px 26px;
+    text-align: left;
+    max-width: 520px;
+    width: calc(100% - 6px);
+    margin: 0 auto;
+    position: relative;
+    left: -3px;
+  }
+  .tool-title {
+    font-size: 19px;
+    font-weight: 700;
+  }
+  .tool-status {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 2px 10px;
+    background: var(--orange);
+    color: var(--paper);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  footer {
+    padding: 28px 24px 36px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  footer a {
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid var(--orange);
+  }
+  footer a:hover { color: var(--orange); }
+  footer .sep { margin: 0 10px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="fox" src="img/fox.png" alt="Quiet Fox Tools logo: a pixel fox curled up asleep">
+  <h1>Quiet Fox Tools</h1>
+  <p class="headline">Quiet tools that do the heavy lifting.</p>
+  <p class="about">Quiet Fox Tools makes focused tools for game developers, starting with real-time lighting and rendering.
+    Each tool solves one problem well, drops into an existing project and stays out of your way.
+    Every tool is built and tested in our own game first, then documented and supported.</p>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <h2>Tools</h2>
+  <div class="tool">
+    <div class="tool-title">Real-time global illumination for URP</div>
+    <span class="tool-status">Coming soon</span>
+  </div>
+</main>
+<footer>
+  <a href="https://github.com/Quiet-Fox-Tools">GitHub</a>
+  <span class="sep">&middot;</span>
+  &copy; 2026 Quiet Fox Tools
+</footer>
+</body>
+</html>
